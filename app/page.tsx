@@ -88,7 +88,7 @@ export default function Home() {
   const currentQuestion = shuffledQuestions[currentQuestionIndex];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-400 via-purple-500 to-pink-400">
+    <div className="min-h-screen bg-gradient-to-br from-green-500 via-green-600 to-green-700">
       <AnimatePresence mode="wait">
         {gameState === 'welcome' && (
           <motion.div
@@ -170,7 +170,7 @@ export default function Home() {
             return (
               <motion.div
                 key={i}
-                className="absolute text-white/20 text-2xl"
+                className="absolute text-white/30 text-2xl"
                 style={{
                   left: `${left}%`,
                   top: `${top}%`,
@@ -201,7 +201,7 @@ export default function Home() {
             return (
               <motion.div
                 key={`flag-${i}`}
-                className="absolute text-4xl opacity-10"
+                className="absolute text-4xl opacity-20"
                 style={{
                   left: `${left}%`,
                   top: `${top}%`,
