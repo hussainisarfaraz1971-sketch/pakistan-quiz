@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Comic Sans MS', cursive, system-ui, sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .quiz-card {
+    @apply bg-white rounded-2xl shadow-2xl p-8 m-4 max-w-2xl mx-auto;
+  }
+  
+  .question-text {
+    @apply text-2xl font-bold text-gray-800 mb-6 text-center;
+  }
+  
+  .option-button {
+    @apply w-full p-4 mb-3 text-left rounded-xl border-2 border-gray-200 hover:border-primary-500 hover:bg-primary-50 transition-all duration-200 font-semibold text-lg;
+  }
+  
+  .option-button.correct {
+    @apply border-green-500 bg-green-100 text-green-800;
+  }
+  
+  .option-button.incorrect {
+    @apply border-red-500 bg-red-100 text-red-800;
+  }
+  
+  .option-button.selected {
+    @apply border-primary-500 bg-primary-100 text-primary-800;
+  }
+  
+  .score-display {
+    @apply text-3xl font-bold text-white text-center mb-4;
+  }
+  
+  .progress-bar {
+    @apply w-full bg-gray-200 rounded-full h-3 mb-6;
+  }
+  
+  .progress-fill {
+    @apply bg-gradient-to-r from-green-400 to-blue-500 h-3 rounded-full transition-all duration-500;
+  }
+  
+  .pakistan-flag {
+    background: linear-gradient(to bottom, #01411C 50%, #FFFFFF 50%);
+    position: relative;
+  }
+  
+  .pakistan-flag::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 25px solid #CE1126;
+  }
+}
